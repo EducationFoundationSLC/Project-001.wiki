@@ -14,7 +14,7 @@ We are looking for people to help with:
 
 The Education Foundation along with donors such as Comcast and Adel Construction Company have provide funding to with obtaining hardware such as:
 Laptops of each student
-A [Lambda Labs](https://lambdalabs.com/) Vector GPU Desktop 
+a [Lambda Labs](https://lambdalabs.com/) [Vector GPU Desktop](https://lambdalabs.com/gpu-workstations/vector) 
 
 Thank you in advance for your interest and help.
 
