@@ -12,7 +12,7 @@ We are looking for people to help with:
 * creating models
 * learning and using C/C++
 
-The Education Foundation along with donors such as Comcast and Adel Construction Company have provide funding to with obtaining hardware such as:
+The Education Foundation along with donors such as Comcast and Adel Construction Company have provided funding to obtain hardware such as:
 Laptops of each student
 a [Lambda Labs](https://lambdalabs.com/) [Vector GPU Desktop](https://lambdalabs.com/gpu-workstations/vector) 
 
