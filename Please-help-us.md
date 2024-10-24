@@ -4,7 +4,7 @@ Thanks for taking a look at our project.  I am working with seven high school st
 
 In addition to solving a real-world problem, we hope to help these students learn to program and create a resume as they apply to colleges.  In addition, we hope that this project (along with Project 002 which will follow this one) will help open doors for them to high-tech companies such as Microsoft, Google, Apple, Tesla, and SpaceX.  If you work at any of these companies, we would really appreciate any support or access to resources you can give us.
 
-If you would like to help with this, please reach out to me at jeacpaf@comcast.net.  My [LinkedIn](https://www.linkedin.com/in/jameseabbott/) page is where you can find additional information on me.
+If you would like to help with this, please reach out to me at jeacpaf@comcast.net.  My [LinkedIn](https://www.linkedin.com/in/jameseabbott/) page is where you can find additional information on me. [Here](https://youtu.be/WCSUJPJYDQI) is our initial presentation we made to the foundation.
 
 We are looking for people to help with:
 * using git and github
