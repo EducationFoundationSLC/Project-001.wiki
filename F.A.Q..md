@@ -1,3 +1,3 @@
 # Frequently Asked Questions
 
-* ## What is Project 001
+## What is Project 001
