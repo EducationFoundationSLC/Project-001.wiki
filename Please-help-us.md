@@ -15,6 +15,13 @@ We are looking for people to help with:
 The Education Foundation along with donors such as Comcast and Adel Construction Company have provided funding to obtain hardware such as:
 Laptops of each student
 a [Lambda Labs](https://lambdalabs.com/) [Vector GPU Desktop](https://lambdalabs.com/gpu-workstations/vector) 
+Other equipment and resources we will need:
+- Traffic type cameras
+- Mini PCs capable of housing GPUs which will be used to control traffic signals
+- Cloud computing services
+- Laptops with GPUs
 
 Thank you in advance for your interest and help.
 
+James Abbott
+Project 001 Director
