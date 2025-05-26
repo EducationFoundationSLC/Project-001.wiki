@@ -113,3 +113,5 @@ Future work could focus on integrating more diverse data sources, such as weathe
 **8. References**   
 
 - Include relevant research papers, technical documents, or project reports on AI, ML, traffic management, and Python.
+- Wendover Productions (2017, July 18). How To Fix Traffic Forever. YouTube. https://www.youtube.com/watch?v=LhR9H2yGSpw&list=PLjnfYL2ZgjqwImWxSk6fw457V2mwEjGu9 
+- [License plate and thermal imaging cameras - YouTube](https://www.youtube.com/watch?v=LhR9H2yGSpw&list=PLjnfYL2ZgjqwImWxSk6fw457V2mwEjGu9) - YouTube video
